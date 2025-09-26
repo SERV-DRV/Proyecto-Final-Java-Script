@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego - Ahorcado</title>
+    <link rel="stylesheet" href="/Style/AhorcadoJuegoStyle.css"> 
+</head>
+<body>
+    <h1>Juego de Ahorcado<br>
+        <small style="font-size: 18px;">por Santiago Enrique De Rosa Vasquez - 2023220</small>
+    </h1>
+    <div id="juego-container">
+        <pre id="figura-ahorcado"></pre>
+        <div id="palabra-secreta"></div>
+        <div id="intentos-restantes"></div>
+        <div id="mensaje"></div>
+        <div id="teclado"></div>
+    </div>
+    <button onclick="AhorcadoJuego()" class="btnJugar">
+        JUGAR / REINICIAR
+    </button>
+    <script src="/JS/AhorcadoJuego.js"></script>
+</body>
+</html>
